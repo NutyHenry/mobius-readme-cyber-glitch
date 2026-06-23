@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" font-family="'Courier New', monospace">
+  <!-- Background dark -->
+  <rect width="800" height="200" fill="#0d1117"/>
+
+  <!-- Scanlines -->
+  <g stroke="#000" stroke-width="1" opacity="0.15">
+    <line x1="0" y1="15" x2="800" y2="15"/>
+    <line x1="0" y1="35" x2="800" y2="35"/>
+    <line x1="0" y1="55" x2="800" y2="55"/>
+    <line x1="0" y1="145" x2="800" y2="145"/>
+    <line x1="0" y1="165" x2="800" y2="165"/>
+    <line x1="0" y1="185" x2="800" y2="185"/>
+  </g>
+
+  <!-- Möbius symbol with RGB glitch -->
+  <g transform="translate(60, 70)" fill="none">
+    <!-- RGB split layers -->
+    <g stroke="#00FFFF" stroke-width="3" opacity="0.75">
+      <ellipse cx="40" cy="30" rx="32" ry="20" transform="translate(-3, -1)"/>
+      <ellipse cx="120" cy="30" rx="32" ry="20" transform="translate(-3, -1)"/>
+      <line x1="75" y1="14" x2="85" y2="46" transform="translate(-3, -1)"/>
+    </g>
+    <g stroke="#FF00FF" stroke-width="3" opacity="0.75">
+      <ellipse cx="40" cy="30" rx="32" ry="20" transform="translate(3, 1)"/>
+      <ellipse cx="120" cy="30" rx="32" ry="20" transform="translate(3, 1)"/>
+      <line x1="75" y1="14" x2="85" y2="46" transform="translate(3, 1)"/>
+    </g>
+    <!-- White core -->
+    <g stroke="#FFFFFF" stroke-width="2.5">
+      <ellipse cx="40" cy="30" rx="32" ry="20"/>
+      <ellipse cx="120" cy="30" rx="32" ry="20"/>
+      <line x1="75" y1="14" x2="85" y2="46" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- RGB glitch text -->
+  <!-- Cyan -->
+  <text x="210" y="115" font-size="58" font-weight="900" fill="#00FFFF" opacity="0.75" transform="translate(-4, -2)" letter-spacing="3">MÖBIUS</text>
+  <!-- Magenta -->
+  <text x="210" y="115" font-size="58" font-weight="900" fill="#FF00FF" opacity="0.75" transform="translate(4, 2)" letter-spacing="3">MÖBIUS</text>
+  <!-- Yellow shadow -->
+  <text x="210" y="115" font-size="58" font-weight="900" fill="#FFFF00" opacity="0.4" transform="translate(0, 0)" letter-spacing="3">MÖBIUS</text>
+  <!-- White core -->
+  <text x="210" y="115" font-size="58" font-weight="900" fill="#FFFFFF" letter-spacing="3">MÖBIUS</text>
+
+  <!-- Random glitch bars -->
+  <rect x="205" y="85" width="45" height="3" fill="#FF00FF" opacity="0.9"/>
+  <rect x="430" y="120" width="60" height="2" fill="#00FFFF" opacity="0.9"/>
+  <rect x="320" y="60" width="30" height="2" fill="#FFFF00" opacity="0.7"/>
+  <rect x="540" y="130" width="25" height="3" fill="#FF00FF" opacity="0.7"/>
+  <rect x="260" y="95" width="20" height="2" fill="#00FFFF" opacity="0.6"/>
+
+  <!-- Tagline -->
+  <text x="210" y="155" font-size="13" font-weight="700" fill="#FF00FF" letter-spacing="3" opacity="0.95">∞ // AGENTICOS · SELF-EVOLVING · 7×24</text>
+
+  <!-- Corner glitch marks -->
+  <g fill="#00FFFF">
+    <rect x="0" y="0" width="30" height="2"/>
+    <rect x="0" y="0" width="2" height="30"/>
+  </g>
+  <g fill="#FF00FF">
+    <rect x="770" y="198" width="30" height="2"/>
+    <rect x="798" y="170" width="2" height="30"/>
+  </g>
+</svg>
